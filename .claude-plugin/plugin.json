@@ -1,0 +1,12 @@
+{
+  "name": "evidence-based-dating",
+  "version": "1.0.0",
+  "description": "17 dating skills for Claude: profile, apps, texting, meeting people in person, dates, consent, relationships, social life, mindset and self-improvement. Every claim labelled by evidence tier, with sources.",
+  "author": {
+    "name": "Lucas Baret"
+  },
+  "homepage": "https://github.com/lucasbaret/evidence-based-dating",
+  "repository": "https://github.com/lucasbaret/evidence-based-dating",
+  "license": "MIT",
+  "keywords": ["dating", "relationships", "dating-apps", "social-skills", "self-improvement", "evidence-based"]
+}

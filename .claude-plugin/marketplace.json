@@ -1,0 +1,13 @@
+{
+  "name": "evidence-based-dating",
+  "owner": {
+    "name": "Lucas Baret"
+  },
+  "plugins": [
+    {
+      "name": "evidence-based-dating",
+      "source": "./",
+      "description": "17 evidence-labelled dating skills for Claude: apps, profile, texting, in-person, dates, consent, relationships, social life, mindset and self-improvement."
+    }
+  ]
+}

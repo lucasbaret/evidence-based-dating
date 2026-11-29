@@ -1,1 +1,5 @@
 .DS_Store
+# Personal files must never be committed
+dating-profile.md
+*-log.csv
+drill-log.md

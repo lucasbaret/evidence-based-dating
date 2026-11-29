@@ -1,6 +1,6 @@
 ---
-name: online-dating-protocol
-description: Evidence-based protocol to build, audit and run a dating-app profile (Tinder, Hinge, Bumble) and an Instagram presence, from photos and bio to messaging, first and second dates, and a weekly KPI loop. Use when someone wants help with their dating profile, dating-app photos, bio or prompts, app settings, openers, texting a match, asking someone out, or a dating plan.
+name: "online-dating-protocol"
+description: "Evidence-based dating protocol: app profile, photos, bio, messaging, Instagram, meeting women in person, flirting, first dates and kiss, self-improvement and mindset, plus a weekly KPI loop."
 ---
 
 # Online Dating Protocol
@@ -19,6 +19,7 @@ The protocol was built and tested for men seeking women on Tinder and Instagram,
 6. **80/20.** Focus on the 20 % of actions that drive 80 % of results; don't fixate on exceptions.
 7. **Measure, change one thing at a time.** The user's own weekly numbers outrank every study in this file.
 8. **Honesty is non-negotiable.** No lying about age, height, location or job. No AI-generated or face-altering photos. No manipulation scripts.
+9. **Online and offline are one funnel.** Apps, Instagram, social circle and in-person approaches feed the same goal: dates with compatible people. Volume beats luck, in every channel.
 
 ## How to run this skill
 
@@ -60,7 +61,11 @@ Personalise icebreaker templates to the user's region and give them a "signature
 
 ### Step 8 — Plan, KPIs and weekly review (section 9)
 
-**Deliverable.** A living protocol document with: summary of the 10 rules, reset decision, photo plan, bio and prompts, field table, settings checklist, messaging sequence and templates, Instagram plan, local-context notes, a dated timeline, a KPI dashboard and a source list. Use a document tool if one is available; otherwise Markdown. Revise it whenever the user brings new data.
+### Step 9 — In person, upstream levers, mindset (sections 10-12)
+
+Use whenever the topic comes up: meeting women offline, parties, social circle, looks, style, body language, voice, confidence, anxiety, overthinking, limerence. Section 13 reviews the techniques taught by the source courses (including the controversial ones) and states how this protocol uses each one.
+
+**Deliverable.** A living protocol document with: summary of the rules, reset decision, photo plan, bio and prompts, field table, settings checklist, messaging sequence and templates, Instagram plan, in-person plan and approach journal, self-improvement checklist, local-context notes, a dated timeline, a KPI dashboard and a source list. Use a document tool if one is available; otherwise Markdown. Revise it whenever the user brings new data.
 
 ## Evidence rules
 
@@ -99,6 +104,12 @@ When the user brings new data that contradicts the current advice, say so plainl
 - **Double Date** — go out as two pairs with a friend.
 - **Photo Enhance**, **Visual Interests**, **Events**, **video speed dating** — announced or piloting.
 - Hinge, Bumble and others use similar engagement signals (activity, likes and passes, responsiveness, profile completeness).
+
+**Hinge (what it discloses):** personalised matching from profile and preference data, Likes and skips, and connections (matches, some number exchanges); no published weights and no personal Elo. **Most Compatible** considers mutual Dealbreakers, recent activity and shared patterns in Likes. **Standouts** can only be answered with a Rose (one free per week). Hinge reported a 2025 recommendation update raised matches by a double-digit percentage (company claim). The story that Hinge uses the Gale-Shapley stable-matching algorithm is historical, not confirmed for the current system. No official documentation exists for a new-user boost, fixed right-swipe ratios or reply-speed bonuses.
+
+**Bumble (11 August 2026):** anyone in a match can now send the first message (the women-first rule is gone for heterosexual matches); reply window extended from 24 to 72 hours; Bumble is "exploring a swipe-free future". Bumble's own survey: 66 % of women said they prefer men to send the first message. Opening Moves (2024) let women set a question men answer.
+
+**Practitioner claims (Zoomology, unverified):** apps may reduce your visibility if you collect matches and never message them; launch with your best photos so you don't waste any new-account visibility; swipe like a person, not a bot.
 
 ## 2. Reset protocol
 
@@ -173,10 +184,14 @@ Hero photo: aim 5/5, minimum 4/5. Photos 2-6: minimum 3/5. Background matters: n
 | 5 | Second portrait | Different outfit and setting (urban, café, colourful wall) |
 | 6 | Personality / warmth | Humour, a trait, family (a parent or grandparent is safe), kindness |
 
+**Storytelling check (Zoomology, practitioner).** The full set should let her imagine spending time with him. Seven shots to cover across the six slots: full body, close-up face, physique, hobby, status (something he's proud of or good at), lifestyle, social life. If a stranger can't name three things about him after the photos alone, the set fails.
+
+**Posing (practitioner).** Look relaxed: lean on something, shoot in less crowded spots, keep an open, expansive posture. Slight lower-lid squint (recurring in "sexiest men" covers, per Vanessa Van Edwards). If looking at the lens makes him rigid, use an averted-gaze shot as a *secondary* photo only, with a neutral or contained expression (see gaze evidence above). Replace a selfie with a "date POV" photo (shot from across the table). No photo where he doesn't appear unless it shows his lifestyle.
+
 ### Hard rules
 
 - No two photos with the same outfit or location; max 2 photos from the same professional shoot.
-- No selfies (bathroom or gym selfies especially), no filters, no AI photos, no face-altering "enhance".
+- No selfies (bathroom or gym selfies especially), no filters, no AI photos, no face-altering "enhance". Some courses suggest asking an AI to "enhance quality while keeping the person exactly the same": allowed only for sharpness, noise and light on a real photo, never for face, body, skin or background swaps, and always compared side by side with the original.
 - No sunglasses ideally, never on the hero photo.
 - Never alone with a woman who could be read as a partner; family only if obvious.
 - No photos with clients, students or minors. No playgrounds. Smoking and guns are polarising: avoid unless it's a deliberate filter.
@@ -195,6 +210,7 @@ Hero photo: aim 5/5, minimum 4/5. Photos 2-6: minimum 3/5. Background matters: n
    - Share reference photos (especially action shots of the signature activity); scout locations with Instagram place search.
    - Change haircut, beard or glasses *before* the shoot. Vet their portfolio: expensive ≠ good.
 4. **Timing**: pick the season and light with the best backgrounds and outfits; look your personal best (training, sleep, a bit of sun), and have fun: it shows in the face.
+5. **Prepare face and outfits before the shoot** (practitioner, Zoomology Looks; details in section 11): haircut chosen to balance the facial thirds, beard or eyebrows to add contrast if the face lacks it, moisturised skin, clean teeth; outfits that fit his proportions, max 3 colour "points" (black/white/grey count 0.5, any colour 1), one accent detail, effortless rather than try-hard.
 
 ### Validation
 
@@ -211,7 +227,7 @@ The classic written bio has four parts: **hook** (makes her double-take), **pers
 
 On Tinder, short bios win for men (SwipeStats, 6,235 male profiles): 1-50 characters 6.9 % match rate, 51-150 5.2 %, empty 5.3 %, 151-300 4.0 %, 300+ 4.0 %. So split the structure: **hook + call to action in the bio (under ~150 characters)**, personal statement and qualifier in prompts.
 
-On Hinge, likes on text prompts were 47 % more likely to lead to a date than likes on photos (Hinge, 2024). Prompts are conversation entry points, not decoration.
+On Hinge, likes on text prompts were 47 % more likely to lead to a date than likes on photos (Hinge, 2024). Prompts are conversation entry points, not decoration. The best-performing prompts share a pattern: they reveal something interesting, spark curiosity, and hand her an easy first message. Specific beats generic ("I plan my trips around the food I want to try" beats "I love travelling"); a circulating figure puts replies at 58 % for shared-specific-interest openers vs 38 % for generic ones (secondary, unverified). State the relationship intent clearly: ambiguity costs right swipes. Hinge also offers voice prompts, video prompts and prompt polls: a voice prompt is a natural home for a musician's or storyteller's signature, if the audio is clean.
 
 ### Writing rules
 
@@ -386,6 +402,51 @@ flowchart TD
 
 Questions that lead naturally to an invite: plans ("Anything fun planned for the holidays?" → a drink before she leaves), places ("Ever been to {PLACE}?" → an offer to go), her life ("So what do you actually do all day?" → "Tell me the rest over a drink").
 
+### Conversation toolkit (text and in person)
+
+**What kills a text conversation.** Match Group survey (2014, 5,000+ people; platform data): women's top turn-offs were grammar mistakes (54 %), too many personal questions (37 %), very short replies (37 %), all caps (28 %); one in three complain about slow replies and one in three about boring questions. The most common reason for ghosting is boredom (2023 study, reported by Zoomology, practitioner-level citation).
+
+**Give a reason for writing.** In person nobody opens a stranger without a reason; the same logic in text (why *her*, why *now*) reportedly lifts replies by ~40 % (attributed to an OkCupid co-founder, secondary). Calibrated, not needy.
+
+**Speed vs relevance.** Fast replies help in the first 24 hours; after that, *contingency* (a reply that builds on what she said) matters more than speed. Read her message from the notification; if nothing relevant comes, don't answer yet. Never invent a delay as a game.
+
+**Text to express warmth, not to check in.** A 2013 study (reported by Zoomology) found relationships faded when men texted just to chat or check in, and grew when texts expressed affection. Use something that happened to him as the excuse for a specific compliment.
+
+**Better questions** (use one at a time, never an interview):
+
+| Technique | Instead of | Ask |
+| --- | --- | --- |
+| Dopamine question (Van Edwards, *Captivate*) | "How was your day?" | "What was the highlight of your day?" |
+| Origin story (David Brooks) | "What do you like about Italy?" | "What happened in Italy that made it your favourite?" |
+| First / last / best / worst (Matthew Dicks) | "Do you like travelling?" | "Worst travel experience you've ever had?" |
+| Feelings, not facts (Duhigg, *Supercommunicators*) | "Where did you grow up?" | "What do you miss about growing up there?" |
+| Revealing question (Dan Ariely, breaking the "boring equilibrium") | "What music do you like?" | "A popular artist you just can't understand?" |
+| Quirky question (Wiseman, speed dating) | "What do you do for fun?" | "A useless skill you're weirdly proud of?" / "What would your friends roast you for?" |
+| Deeper, step by step (Altman & Taylor's social penetration; Aron's 36 questions) | A heavy question too early | Light first ("Would you like to be famous?"), personal later |
+
+**Stories.** Start from a safe "trigger topic" (weather, food, work, weekend), tell a short true story with emotional details (what he felt, what the other person's face did), then boomerang it ("What's the craziest thing that happened to you on a rainy day?"). A contradiction makes a story interesting (Will Storr): "The best part of the concert was when it ended…". Stories show qualities that bragging can't.
+
+**Humour.** Funny = a *benign violation* (McGraw & Warren, 2010): not too safe ("That's OK"), not too harsh ("I'm leaving"), but "I've already told my parents it didn't work out between us." Four formulas (Steve North): exaggeration, the switch (lead one way, land another), the combination (two unrelated ideas, e.g. calling her "Dory" when she forgets the topic), and her flaw in a future situation ("So in 40 years you'll still insist you didn't like me first?").
+
+**Turning a normal conversation flirty** (Jack Morin: attraction + obstacles = excitement):
+
+- Unusual answers (Von Restorff effect): "Favourite place to hang out?" → "Right now? This table isn't doing too badly."
+- Vivid answers (picture superiority effect): "A small beach house, warm nights, no phones" beats "anywhere with a beach".
+- Gamify: answer "Guess." Close → "Mind reader, huh?"; wrong → light tease.
+- False disqualification, playfully: "Not into spontaneous plans? Shame, I had such high hopes for us."
+
+**Six ways people flirt** (study of *Love Is Blind* conversations, as reported by Zoomology): imagined future ("If we were on a date, I'd take you for sushi"), metalinguistic ("Look at us getting flirty"), sexual innuendo (only after strong comfort and if she plays along), playful self-praise ("People always want me for my wealth"), standout compliments ("sultry voice" rather than "beautiful"), humour ("I'm a good kisser, my Google reviews are up there"). Good flirting is obvious enough to show interest, deniable enough not to sting.
+
+**Compliments that land.** Never generic or about her body early. Compliment what she chose or worked for (how she matched her shoes and top), use a contrast when it comes up naturally, compliment behaviour ("You can be pretty interesting sometimes"), or make it suggestive ("I'd like more conversations like this"). Neil Strauss's "three qualities" question flips the frame: "Name three things that would make me want to know you better, not about your job or looks." Complimenting an insecurity is risky: only if sincere and she raised it.
+
+**Cold reading** (a playful guess about her). Forer (1949): people rate generic personality descriptions as highly accurate (4.26/5). Rules: conditional ("You can be stubborn when you care about something"), slightly specific (tie it to a situation or a contrast: "Some people see you as shy, I think you just take a while to warm up"), confident, positive, and watch her reaction; if she disagrees, laugh it off ("I was just trying to get to know you"). Ground it in what she said or posted, never in her looks or origins.
+
+**Teasing and role reversal.** Once there is trust, light teasing among equals shows he isn't begging for approval: "You work out a lot? So you'll judge me every time I eat pizza." If she teases back, either tease once more or turn it into a quality. Role reversal: playfully act as if *she's* the one rushing ("Hands off, I don't want to rush things"). Stop the moment it stops being fun for her.
+
+**Tests ("shit tests").** A provocative question or tease that checks whether he stays calm. Options: exaggerate ("I say this to all beautiful women… my grandma included"), take it as attention ("Checking out my shoes, I see"), reframe ("I only date women who break their own rules"), accept with a laugh ("Yeah, not my best day"), or ask her to ask nicely (people like those they do favours for, Ben Franklin effect; and resist being ordered, reactance theory). If she says she wants a relationship and he's unsure: "I'm open to one, I just don't promise it before knowing someone." Real disrespect is not a test: leave politely.
+
+**Open loops.** People remember unfinished things (Zeigarnik effect; replication mixed): "I'll tell you that story in person" turns texting into a reason to meet.
+
 ### Leaving the app and inviting
 
 1. **Exit by his 3rd or 4th message**, or as soon as the tone is good: an activity that flows from the conversation + the number. "You haven't been to {PLACE}? Let's fix that. Drop me your number and I'll text you a plan." The date gives her a reason to share her number. Chatting too long online leads to idealisation and disappointment; the link between online duration and first-date quality is curvilinear (Ramirez et al., 2015).
@@ -394,6 +455,7 @@ Questions that lead naturally to an invite: plans ("Anything fun planned for the
 4. She says yes: "Perfect, see you there at 7. I'll confirm on the day." Then nothing until the day.
 5. **Day of**, late morning: "Morning {name}! We're still good for {PLACE} at 7 tonight?"
 6. She hesitates to meet: suggest a short call instead of more texting. Don't become a pen pal.
+7. **Make the invite vivid** (picture superiority effect): describe the place in one concrete line ("a tiny café with a terrace over the ocean, best iced coffee in the west") instead of "want to grab a coffee?".
 
 ### Reading her interest (digital body language)
 
@@ -403,6 +465,8 @@ Questions that lead naturally to an invite: plans ("Anything fun planned for the
 | Length | Long messages, repeated letters ("sooo good!!") | Abbreviations, "ok", "k" |
 | Timing | She writes first; a good-morning message | Repeated slow, dry replies |
 | Punctuation | Exclamation marks, emojis | Full stop on a short reply ("Yes."), read as less sincere (Klin et al., Binghamton, 2015) |
+
+More cues (Erica Dhawan, *Digital Body Language*; Zoomology): a good-morning text means he's on her mind; elongated words ("Heyyyy", "Okkk") and keyboard smashes show excitement; abbreviations ("wyd", "K") show low effort or busyness; repeated "!!!" reads as enthusiasm, repeated "???" as confusion or annoyance ("Great!!!" vs "Why???" after "I think I like talking to you too much"). The more warm emojis she uses (hearts, 😉 😏 🤭 🙈, flowers), the warmer she is. Look at the **message ratio**: if her messages are as long and as many as his, she's interested; if he writes paragraphs and she sends lines, she's being polite.
 
 Two weak exchanges in a row: invite once; no clear answer, move on. For himself: no full stop on short replies, 1-3 emojis per message at most (Match Singles in America: 52 % of emoji users had a first date that year vs 27 % of non-users; correlation only). Early on, don't over-signal interest: in one small study women were more attracted to men whose interest was uncertain (Whitchurch et al., 2011). Be clear about the invitation, restrained about the enthusiasm.
 
@@ -414,6 +478,32 @@ Two weak exchanges in a row: invite once; no clear answer, move on. For himself:
 - Two sentences max about work or side projects; listen more.
 - If asked what he's looking for, answer simply and honestly.
 - Kindness and intelligence are the top-ranked traits for both sexes across 45 countries (~14,000 people, 2020): show them.
+
+**Design by inversion** (Munger: "invert, always invert"). A first date fails by being boring or awkward, so:
+
+- *Against boredom:* keep it under ~90 minutes, it's a chemistry check, not an assessment (Jehan Rajendra, practitioner). Pick something slightly unusual rather than a standard dinner. Change place after 20-30 minutes if possible (novelty; practitioner): café → walk → viewpoint. Coffee beats a restaurant for date 1 (cheaper, no eating anxiety); if it's food, pick something to share (a figure of 43 % → 93 % second-date chance with food sharing circulates without a traceable source: unverified). Worst-rated first dates in an 11,000-person survey: cinema, fast food, staying home, a parent's house, then plain restaurants and pubs (practitioner-reported survey).
+- *Against awkwardness:* greet with a hug if the vibe allows; prepare a few good questions (Van Edwards: "Working on any passion projects?", "What were you like as a kid?", "Best advice you've ever had?", "Anything you don't eat?", "Any good restaurant lately?"). Socially anxious men tend to rate women as less warm than they really are, even when the women smile and laugh (study reported by Zoomology): when nervous, assume she's more comfortable than it feels.
+- *Presence cues:* competence (upright posture, calm hands, strong eye contact on his key point, a hardened lower lid when she says something important) plus warmth (head tilt, Duchenne smile that reaches the eyes, leaning in, torso and toes facing her). Comfort is working when she opens up, closes the distance and touches more.
+
+### Reading interest in person
+
+Women initiate most courtship non-verbally; men follow up (Monica Moore's field observations, 1985; Allan & Barbara Pease, practitioner). Signals to know:
+
+- **Glances:** a quick look then away, repeated (Moore's "Glance II"), or a long focused look ("Glance III"). Third look or more usually means she wants a connection.
+- **Body:** torso and feet pointing at him, standing close, not pulling back when he gets closer, standing on tiptoes to hear him, solitary dancing while glancing his way, hair flips, adjusting clothes (grooming), head nods.
+- **Voice and laughter:** laughing *before* the punchline ("pre-laughing"), laughing at things that weren't jokes, playful insults ("You're the worst") delivered with a smile.
+- **Touch:** touching him, especially holding contact longer than ~3 seconds; playful arm punches.
+- **Words:** nicknames, compliments, asking whether he has a girlfriend, calling him a "player", looking at him for his reaction when in a group.
+- **Not reliable alone:** a smile (most frequent signal, also simple politeness). Read clusters, not one sign. Mehrabian's "7 % words" is often misquoted: it applies to ambiguous feelings, not all communication.
+
+### Physical escalation and the first kiss (consent first)
+
+- **Escalate gradually and only with reciprocity.** Natural, low-stakes touch first: a hug hello, arm-to-arm contact, a touch on the shoulder when she says something funny (only if already close), hand on the lower back through a door, offering his hand in a crowd, removing an eyelash, a playful spin if there's music. Never jump steps: if they haven't even high-fived, don't take her hand. Stay in her "social space" until she closes it. Every step has to feel optional to her.
+- **Kiss readiness** (2023 study of recurring patterns, as reported by Zoomology): proximity, mutual orientation, smiling, gazing, affectionate touch, then a "waiting" stillness. A closed-lip smile invites a kiss more than a toothy one; lips slightly parted is a strong cue; a romantic gaze moves eye → eye → lips (friendly gaze goes to the forehead).
+- **Signal, then let her meet him.** Look at her lips, her eyes, her lips again while leaning in; go ~90 % of the way and let her close the last 10 %. About two-thirds of people tilt their head right (Güntürkün, 2003). Asking is fine and can be playful: "Do you want to kiss me?" Yes → kiss; "maybe" → "Let's find out"; **no → it's a no**: smile, move on, no retry with another method. A pause with deep eye contact builds anticipation (old Hays Code "near-kiss" scenes; dopamine rises in anticipation of a reward, Fiorillo, Tobler & Schultz, 2003). A light tease just before ("You've got something on your cheek… no, I lied") is optional fun, not a technique to make her feel she "lost" the kiss.
+- **Kissing well** (Hughes, Harrison & Gallup, 2007: women rate kissing as more important than men do, and a partner's teeth and breath highly): healthy teeth and fresh breath, little tongue at first and match her rhythm, use hands (waist, face), short breaks to breathe, variety once comfortable, neck kisses only when the vibe is clearly there, a good scent, and be the one who pulls back first. For women the first kiss is often a prerequisite to anything more (~90 % in Hughes's sample, vs ~50 % of men).
+- **Sexual tension** (attraction not yet acted on): anticipation and long mutual eye contact (Kellerman et al., 1989: 2 minutes of mutual gaze raised reported affection between strangers), light sexual teasing ("Careful, keep talking like that and I might start liking you"), friendly disagreement once attraction is there, and word choice ("something you've always *desired*" rather than "wanted"). Only at the level she reciprocates.
+- **Going home together:** invite plainly and give an easy exit ("Want to come over for a tea? Totally fine if you'd rather call it a night"). Choosing a date spot near home, or a walk that passes by, is fine; staging a pretext so she can't say no to the real question is not. Check in as things progress; enthusiastic yes, every step.
 
 ### After the first date (the date matters more than the text)
 
@@ -429,6 +519,20 @@ Two weak exchanges in a row: invite once; no clear answer, move on. For himself:
 - Bigger plans (a weekend trip) only once things are clearly going well.
 - Exclusivity is discussed in person, not by text. If she sets a boundary ("only with someone exclusive"): "I respect that."
 - **Flirting and spicier texting**: lead in person first. By text only after real physical closeness, always at the level she sets, and never pushy. Consent and respect apply in every channel.
+
+### Red flags and green flags
+
+Practitioner list (Zoomology) with the research behind each:
+
+| Red flag | Evidence |
+| --- | --- |
+| She left someone else to be with him | People "poached" from a relationship report lower commitment, more interest in alternatives and more infidelity (Foster et al., 2014) |
+| Constant belittling, eye-rolling, mockery | Contempt is one of Gottman's strongest predictors of divorce |
+| Refuses to talk when problems arise | Stonewalling, another Gottman predictor |
+| Her friends strongly disapprove | Perceived friend approval predicts lower breakup risk (Sprecher & Felmlee) |
+| High-conflict parents | Parental marital conflict was linked to more conflict in children's later marriages (longitudinal study, 297 parents) — a risk factor, never a verdict |
+
+Green flags mirror them: she turns toward his small bids for attention (Gottman), repairs after tension, is warm with people who can't do anything for her. Apply the same list to himself.
 
 ### When things go wrong ("fool me once")
 
@@ -450,6 +554,10 @@ Two weak exchanges in a row: invite once; no clear answer, move on. For himself:
 
 Use serendipity and shared experiences: she posts an activity he loves, they turn out to live in the same city, she travels somewhere he knows (send one useful recommendation, then offer to catch up when she's back and follow up slightly later than promised), or he passes the bar of their first drink. One message, one concrete proposal, accept the answer. After a bad ending, wait months, then reach out with a genuine memory and what has changed.
 
+### Once together: keeping desire alive
+
+Love feeds on closeness and stability; desire feeds on novelty, mystery and some distance (Esther Perel, *Mating in Captivity*). Keep both: separate passions and friends, new shared activities (Aron et al., 2000), seeing each other in their element, turning toward each other's bids (Gottman). Some courses quote Alain de Botton on "injecting jealousy" to rescue a relationship: this protocol doesn't use manufactured jealousy (see section 13).
+
 ## 7. Instagram (after the dating app works)
 
 Dating on Instagram is like dating on apps without guardrails: it doesn't tell you who's single, and social proof matters more. Cold DMs to strangers almost never work. Start building now, approach only once app matches are regular; expect 3-6 months.
@@ -467,6 +575,7 @@ Dating on Instagram is like dating on apps without guardrails: it doesn't tell y
 - Rhythm: one quality post per week fills the grid in about two months. Good profiles reflect a real lifestyle.
 - **Qualify before writing:** single (no partner in recent photos or tags)? Compatible (same area, close lifestyles)? Existing link (mutual followers, same scene)? No link → don't DM strangers.
 - **Approach:** reply to a story with a "why now" reason (she's at a concert he knows, a trail he's done). One contextual message that makes her smile; no date request in the first message; no repeated follow-ups.
+- **Discover through mutuals** (Zoomology): build a real network (friends, classmates, colleagues, people from his scene), look at friends' followers and story reposts, follow women he'd realistically have a reason to know. A follow-back is a weak sign; story likes and comments are stronger. Best of all: meet through mutual friends, then follow.
 
 ## 8. Small markets, reputation and boundaries
 
@@ -478,7 +587,7 @@ Dating on Instagram is like dating on apps without guardrails: it doesn't tell y
 - **Second app:** only once the first is exhausted; check which apps are actually used locally.
 - **Genuinely small pool:** accept a smaller pool, widen the radius on trips, or spend time where more people are. People complain about dating in every city, so check the profile before blaming the market.
 - **Tougher on apps:** some groups get fewer right swipes (OkCupid reported it for South Asian men in the US; height filters penalise shorter men). Play to strengths, use humour on visible traits, and don't rely only on apps.
-- **Don't rely only on apps.** About 39 % of US heterosexual couples met online in 2017, versus 2 % in 1995 (Stanford data via Statista): the first channel, not the only one. Recurring offline places (clubs, classes, jam sessions, sport) create the mutual connections Instagram needs and the community many users are also looking for. Apps' group features (Double Date, events) help too.
+- **Don't rely only on apps.** About 39 % of US heterosexual couples met online in 2017, versus 2 % in 1995 (Stanford data via Statista): the first channel, not the only one. Recurring offline places (clubs, classes, jam sessions, sport) create the mutual connections Instagram needs and the community many users are also looking for. Apps' group features (Double Date, events) help too. Full in-person method in section 10.
 
 ## 9. Plan, KPIs and weekly review
 
@@ -512,7 +621,139 @@ With a reset, everything after the shoot shifts by at least 3 months; use the wa
 - Monthly: export app data to check the real numbers.
 - Note what worked in messages; reuse it.
 
-## 10. Evidence base
+## 10. Meeting women in person
+
+### Table stakes (Approach Academy, practitioner)
+
+1. Most single women say they want to be approached more often and would rather meet a partner in person than online (course survey, N > 15,000; unverified).
+2. Be respectful and friendly: don't "hit on" women, treat them as people.
+3. Look like he takes care of himself: healthy and groomed, not a model. People tend to pair up with partners at a similar level.
+4. Rejection will happen even when everything is right; the main reason is that most women aren't single.
+5. Approaching is a skill like a language or swimming: average guys who practise beat attractive guys who don't.
+
+### The blueprint (5 steps)
+
+1. **Choose the right environment** (below).
+2. **Look for her signal.** Eye contact = yellow light (proceed promptly, with care); smile = green; frown or grimace = red. First look often checks gender, second checks him out, third+ seeks connection. Signals help but are not a requirement. A reason makes a request easier to accept (Langer's copy-machine study, 1978: "because…").
+3. **Approach and break the ice.** Walk over promptly (fear grows within seconds: practitioners talk of a "3-second window"), phone away, good posture, smile. Come from her side, not head-on or from behind. The line matters less than the delivery. Three buckets:
+   - *General:* "We made eye contact and I wanted to introduce myself." / "I'm {name}, I don't think we've met, what's your name?"
+   - *Contextual:* "Whatever you're drinking looks so refreshing, iced tea?" / "Single or double shot kind of day?"
+   - *Personal* (something about her that stands out, never sexual; eyes are usually safe): "Sick kicks. Did I just meet a fellow sneakerhead?"
+   - *Indirect opinion opener* (Zoomology): ask for her expertise with **rooting** (he wants nothing but an opinion) and a **time constraint** (it'll be quick): "I'm new around here, quick question: what's your favourite coffee here?" Rules: open-ended, spontaneous and curious, about something she'd enjoy having an opinion on, no sudden mood switch (be already smiling when he walks in), no opening "sorry".
+   - Flirt level is a dial: too sterile ↔ flirty ↔ too sexual. Aim for flirty, using eye contact, expression and voice as much as words.
+4. **Lead the conversation and qualify.** Find commonalities (birds of a feather) and get her talking (~70/30 her); open-ended questions; *support* her topic ("How did that feel?") rather than *shifting* to his own story; be fully present. Read, watch comedy, learn local history. Qualify on three things before asking her out: anything in common? single? signs she likes him? "What are you up to this weekend?" answers the last two (and she'll often mention a boyfriend). Watch her feet. Feeling overwhelmed: focus on conversation over qualification.
+5. **Ask for a date, not just a number.** Conversations can be short. Ask to see her again with a contextual idea ("Since you love pizza, I know a deep-dish spot…"), then take the number once she's opted in, not her Instagram. The only creepy risk is rushing this step without qualifying.
+
+### Environments: stigma × interest specificity
+
+- **Interest specificity:** how particular the place is to a shared interest (wine bar < wine tasting class < invite-only wine event). Higher = commonality already done.
+- **Location stigma:** what it costs *her* to be approached there (judged by family or colleagues, a place she goes every day, her workplace). Higher stigma = more trust needed first, often 2-3 friendly interactions before asking.
+- Target **low stigma, high specificity**: specialty restaurants, niche concerts, travel, one-off events tied to his interests. Raise specificity with props (a T-shirt of his club, a camera, an instrument case, a dog).
+
+| Place | Specificity / stigma | Notes and icebreaker |
+| --- | --- | --- |
+| Street | None / busy | Rarely worth it |
+| Bars, clubs | Low / low, loud | Many singles; "There's a girl here I think is cute, what would you say to her?" |
+| Gym | Medium / higher | Never interrupt a set; eye contact and smile, talk between sets or at the smoothie bar; 3 interactions |
+| Café | Depends / medium | "Single or double shot kind of day?" |
+| Grocery store | Low / medium | "Never tried those, are they good?" |
+| Public transport | Low / medium | Light context line |
+| Petrol station | Low / low | Comment on the car |
+| Office | High / high | See special situations |
+| Travel | High / very low | Best: remote places create instant connection |
+| Racket sports, social sports | Good / low | "You've got a serious stroke, how did you start?" |
+| Volunteering | Good / low | Shows character, gives a topic outside the event |
+
+Third places (Oldenburg, 1989): home and work expose him to few new people; cafés, clubs, classes and events give a stream. **Social clubs** (repeated exposure, shared interest, no cold-approach pressure), **social events** (everyone expects to meet strangers), **run clubs** (some cities have singles run clubs), then everyday social spaces.
+
+### Special situations
+
+- **She's working (barista, server):** it's her job to be friendly; qualify harder. "Want to grab a drink some evening when you're not working?" Weigh the risk of losing his regular spot.
+- **Coworker, neighbour, church, his regular gym:** build a personal connection over time, use mutual connections to qualify, treat anything short of a clear yes as a no, one strike and out. Never with clients, students or their parents (section 8).
+- **With 1-2 girlfriends:** approach the group ("I don't mean to interrupt girls' night…"), or go direct. **4+ women:** only with friends, approach a subset. **Group with guys:** usually skip. **Friend blocking:** handle it directly with her, be ready to part ways; generally win the friends over. **She wants to rejoin friends:** let her go. **With her mum or grandma:** like the small-group case; anyone else: skip.
+- **Previously matched online:** if 6+ months and he behaved, approach normally; otherwise skip. **Too noisy:** skip, unless chemistry is obvious, then hand her his phone on the new-contact screen. **She's busy or has headphones on:** skip. **Another guy is chasing her:** enjoy the night, make a move on the way out.
+- **Parties** (Zoomology, from Neil Strauss): arrive smiling and talk to people first (warm up, look like fun); expansive body language, look around the room, friendly contact with male friends (Renninger, Wade & Grammer, 2004, bar observations); best opener is being introduced by a friend (and a friend can start a chat then introduce him); keep it fun with playful follow-ups ("You study psychology? Should I be worried you've been analysing me?"); tell stories with a twist; close with a number ("I should get back to my friends, but I liked talking to you") or a change of venue ("Somewhere quieter so I can hear you?").
+
+### Managing missteps
+
+- Following the blueprint, expect most approaches to go fine (course claims > 50 % "hit rate"); fewer than a third should reach step 5, since many aren't single and he should filter too. If it's not a fit for him: "I've gotta move on, great chatting with you."
+- Rejection lines: boyfriend → "He's a lucky guy, great chatting with you" (don't ask to be friends); boyfriend interrupts → introduce himself, leave soon; polite no → "No sweat, enjoy your evening"; rude → "OK, enjoy your night." One stranger's opinion, a test of courage, not proof he did anything wrong.
+- **Common mistakes:** too few approaches (count them), wrong environments ("fire-pit guy or velvet-rope guy?"), wrong women (target women he'd genuinely click with), poor social life outside dating, impatience.
+- **Creepiness** (McAndrew & Koehnke, 2016: uncertainty about intent is the core of "creepy"): staring before interacting, repeated lip-licking, standing too close, touching too soon or too often, laughing at odd moments, forced smiles (use a Duchenne smile), greasy or unkempt hair. Size matters: a big man approaching should be extra clear and relaxed.
+- **Recovering:** a flat conversation → observe something shared, give her something to work with (an opinion or anecdote, not another question), follow up, or a playful cold read. An awkward moment → acknowledge it (people who acknowledge a social slip are judged better, 2023), laugh it off, apologise if he offended, break the silence with a question, or turn it into charm (pratfall effect: "Usually I'm funny. You have a very inconvenient effect on me.").
+- **Case-study lessons:** shoot the shot in person rather than following up on Instagram; a "hail mary" (giving his number on the way out) can work; a warm, specific line ("You have this glow, did you just get engaged?") opens doors; slow-play in places he sees her regularly; don't chase someone out of a class.
+- **FAQ:** severe approach anxiety may be a medical issue, see a doctor; most women are open to men of other backgrounds; an intimidating look → smile more; a place with no women → consider where he lives; is it a numbers game? Partly: volume plus skill. Consistently not texted back → fix the texting.
+
+### Approach journal (daily)
+
+Goal: chat with at least one woman a day (practice counts, including people he isn't attracted to). Log every time he approaches *or* wanted to and didn't: date, place, details (what she was doing, holding, wearing), what he said or could have said, what went well, what to improve. Weekly: where attractive, approachable women actually are, which openers work, what he consistently avoids; set one goal for the next week. Think like a scientist: beware sample bias and confirmation bias.
+
+**Starter checklist** (Zoomology Game): small talk with 3 strangers; compliment 3 strangers; write 5 dopamine questions and use them with a friend; attend a group activity alone and make a friend; ask an attractive woman for an opinion; prepare 3 stories (trigger topic, emotion, boomerang); give a woman a specific compliment; practise 3 cold reads; indirect approaches until 3 contacts; turn one into a date. **Meet-more-women checklist:** refresh photos, swipe and follow via mutuals, expand the social group (friends bring friends), ask friends and their partners about single friends, join a club or events app, go to an event, 3 low-pressure indirect approaches, message and book a date.
+
+## 11. Upstream levers (practitioner, Zoomology "SMV")
+
+The course frames attraction as "sexual market value" built from game, looks, personality, status, resources and age. Use it as a self-improvement checklist, not as a score of a person's worth. Each lever below is practitioner advice unless a study is named.
+
+**Looks.** "We're as attractive as our worst feature": people agree more on what's unattractive than on what's attractive (Yali vs Polish study, 2013), so fix weak points first.
+
+- Hygiene: teeth twice a day, daily shower, groomed hair (greasy hair reads as uncalibrated).
+- Face: measure the facial thirds and pick a haircut that balances them (larger upper third → shorter top such as a Caesar; smaller upper third → volume or slick-back); add contrast with beard or fuller brows if the face looks flat; moisturiser for his skin type; diet to reduce facial puffiness. Hair loss or beard growth treatments (minoxidil, derma-rolling): see a doctor or pharmacist first. Symmetry is overrated except for very visible asymmetries (eyes).
+- Body: perceived upper-body strength explains most of the variance in men's *bodily* attractiveness ratings (Sell et al., 2017; often misquoted as "70 % of attractiveness"). Women building an ideal male avatar enlarged chest and shoulders (V-shape). About 10+ hard sets per muscle per week is the commonly cited optimum, with 7+ hours of sleep; track progress; neck training is an underrated extra.
+- Style: 80/20 basics. Colour: complementary is risky, analogous is safer, neutrals plus one colour is safest; points rule (neutral 0.5, colour 1, max 3). One "point" (an accent accessory). *Kkuankku* (effortless) beats *kkukku* (try-hard). Clothes that fit his proportions. Ask women he knows for outfit feedback. A signature fragrance.
+- Rate himself roughly against common standards and stranger feedback rather than mirrors; no system gives a true universal score.
+
+**Personality.**
+
+- Pick 1-3 iconic traits and own them (people love specificity: a beggar asking for "37 cents" got more than "any change", 1994). Introduce himself with an angle ("I spend more time in the air than on earth" instead of "I'm a pilot"). Try new things: even a failed experience becomes a story.
+- Read and influence: emotions are contagious; watch his own cues (leaning, fidgeting, angling away). Avoid the drama triangle roles (rescuer, victim, persecutor) and use their healthy versions: coach ("I support, not control"), creator ("I can handle this"), challenger ("I confront with respect").
+- Practise warmth (smiling, listening, interest) and competence (clear speech, posture, opinions) in the same conversation; charismatic people show both.
+
+**Status.**
+
+- Body language: strong eye contact, upright, feet planted, no fidgeting, shoulders down; slower, relaxed walk. Voice from the chest, fewer fillers and hedges, sentences that slow down at the end. Learn a few precise words.
+- Thrive, neutral and survive places: list ten regular places, sort them by how confident he feels there, spend more time and meet people in the "thrive" ones (Van Edwards' point-guard metaphor).
+- Social proof: being seen with attractive female friends raises men's rated attractiveness (2014 experiments) — earn it through real friendships. Being desired yet selective is the profile women rate best for long term.
+- Self-sufficiency (not rearranging his life for her) and boldness (playful confidence when teased) signal options; his possessions also signal personality (Gosling et al., 2002, "room with a cue"): a tidy space, books, a real hobby on display.
+- "Willingness to emote": say what he thinks, calmly, including when someone is disrespectful; leave politely if she keeps belittling his passions.
+- Protectiveness: women's fear of crime is shadowed by fear of assault (Ferraro, 1995): making her feel safe (walking her to her car, choosing safe places) matters.
+- Storytelling: one great true story with dialogue, sensory details and a climax, tested on friends.
+
+**Resources.** Habits (Atomic Habits: cue, craving, response, reward; make bad habits harder, good ones obvious, attractive, easy, satisfying), learning (active recall roughly doubles retention vs re-reading, Roediger & Karpicke 2006; spaced repetition, Ebbinghaus), first-principles and inversion thinking, a list of cognitive biases. Money matters to many women, mostly through what it says about drive, skill and stability.
+
+**Age.** Men tend to get the most attention in their late twenties as status and experience grow while looks stay stable (course reading of dating-site data). Nothing to fix; play the strengths of his current stage.
+
+## 12. Mindset and wellbeing
+
+- **Confidence tricks** (practitioner): plant his feet, slow down, give his hands a job, prepare stories, warm up socially before the important conversation.
+- **Shyness:** be the buyer, not the seller (Ellen Hendriksen): go in asking "Do I like her?" rather than "Will she like me?". Many of the best dates happen when he's not trying to impress.
+- **Social anxiety:** if symptoms are intense (freezing, avoiding, physical panic), it's more than shyness: suggest seeing a doctor or therapist rather than pushing exposure alone.
+- **Overthinking:** rumination is driven by intolerance of uncertainty; switch to problem solving (define, gather info, options, one action) and set a time limit.
+- **Limerence** (obsessive crush on someone unavailable): it grows from loneliness, then infatuation, then idealisation. Reduce contact and fantasising, rebuild a full life (friends, projects, other dates), and look for the void it fills.
+- **Rejection and apps:** high rejection sensitivity is linked to compulsive app use and lower wellbeing (2025 research). Cap sessions, judge the profile by weekly numbers, keep a life outside dating.
+
+## 13. Course techniques reviewed
+
+The source courses also teach techniques this protocol rewrites or doesn't use. They are kept here so nothing is lost and the reasoning is explicit.
+
+| Technique (source) | What the course says | Evidence | How this protocol uses it |
+| --- | --- | --- | --- |
+| Survivability / replicability, "shield theory" (Mystery Method via Zoomology) | Women raise shields (ring, "I have a boyfriend", friends) against low-value men | Evolutionary storytelling, untested | Useful reminder that strangers ask "what does he want, how long will this take?" → indirect opener with rooting and time constraint |
+| Negs and IODs to "lower her perceived value" when she's out of his league (Zoomology, *Titanic* analysis) | Subtle insults and signs of disinterest raise his relative value | No evidence; backfires easily (the course admits it) | Not used to lower anyone's self-esteem. Kept: playful teasing among equals once there's trust, stopping when it isn't fun |
+| Disqualification, Bait-Hook-Reel-Release (Mystery) | Compliment, then playfully "reject" her ("you're way too stubborn for me") | Practitioner | Light false disqualification as humour only ("Shame, I had such high hopes for us") |
+| Unpredictable rewards (Skinner via Zoomology) | Alternate interest and disinterest so she gets hooked | Variable rewards are addictive (that's the problem) | Not used as a strategy. Be consistent and clear about the invitation, restrained about enthusiasm early |
+| Kiss "neg" ("you spit on me", "here's a gum") and retrying after a no (Zoomology) | Make her feel she lost the kiss so she wants it more; after "no", neg, show value, try another way | None; the retry ignores consent | A tease can be fun if it's obviously a joke. A no ends it |
+| Anti-Slut-Defense and plausible deniability + foot-in-the-door (Mystery, Freedman & Fraser 1966) | Build the evening as small steps toward his place with a pretext ("meet my dog") | Foot-in-the-door is real; using it to bypass her stated limits is manipulation | Honest invitation with an easy exit (section 6) |
+| Cold reading / Forer effect | Vague statements feel personal and make her open up | Forer is real | Used playfully and honestly, grounded in what she shares |
+| Sunk cost: make her invest (Zoomology Comfort) | The more she invests, the harder to leave | Investment model research is real | Mutual investment: questions, shared projects, both opening up (Aron's 36 questions, levels of conversation: informal → personal → relational) |
+| Lean back to hold power (Zoomology) | The less invested person leans back | Practitioner | Relaxed posture early, leaning in once comfort is building |
+| DHV, status consistency (Zoomology) | Act high status and people adjust | Practitioner | Show qualities through stories and calm self-respect |
+| Preselection tricks (female friends, wearing a female fragrance) | Signal other women want him | Mate-choice copying is real (2014 experiments) | Real friendships and social proof only; no fake signals |
+| Jealousy to revive a relationship (de Botton quote) | Threat of infidelity rekindles desire | Mostly harmful | Not used; novelty, autonomy and shared new activities instead |
+| Friend-zone escape plan (YouTube video: vanish for about 3 weeks, a "dopamine cycle" of appearing and disappearing, adrenaline dates and horror films, then confess or "friendzone her") | Engineer hormone spikes so a friend becomes a partner; Stockholm syndrome as a lever | Engineered stress bonding leans on debated misattribution studies (Dutton & Aron, 1974); the Stockholm claims overreach; vanishing on purpose is intermittent reinforcement | Not used to turn a no into a yes. Kept: ask early what they are looking for, accept a clear no, real shared new activities with people you want as friends, an honest confession if feelings remain and they are receptive |
+| Mehrabian 55/38/7 | Words are only 7 % of communication | Misapplied outside ambiguous emotions | Non-verbal matters; words still matter |
+| Zoomology Opener AI | A GPT to choose where and how to approach | Tool, unavailable at times | This protocol plays the same role |
+
+## 14. Evidence base
 
 | Finding | Practical consequence | Source |
 | --- | --- | --- |
@@ -542,6 +783,22 @@ With a reset, everything after the shoot shifts by at least 3 months; use the wa
 | Tinder: men's median message 12 characters, 63 % sent within 5 min (Tyson et al., 2016, ~480k profiles) | Effortful openers stand out | arXiv |
 | Tinder users lower body satisfaction; men lower self-esteem (Strübel & Petrie, correlational) | Cap time, judge the profile not yourself | APA convention |
 | Smiling vs not: no significant effect, except no smile + no gaze hurts (Photofeeler replication, 7,140 photos) | Avoid the brooding look-away | Photofeeler |
+| Women display many non-verbal courtship signals that precede men's approach (Moore, 1985) | Read signals, then approach | Ethology and Sociobiology |
+| Giving a reason increases compliance (Langer et al., 1978) | Openers and asks with a "because" | Journal of Personality and Social Psychology |
+| Uncertainty about intent is the core of creepiness (McAndrew & Koehnke, 2016) | Be clear and relaxed, don't stare first | New Ideas in Psychology |
+| Successful men in bars used expansive posture and looked around the room (Renninger, Wade & Grammer, 2004) | Open body language at parties | Evolution and Human Behavior |
+| Humour arises from benign violations (McGraw & Warren, 2010) | Tease without hurting | Psychological Science |
+| Most people tilt their head right when kissing (Güntürkün, 2003) | Tilt right | Nature |
+| Women value kissing more and use it to assess partners (Hughes, Harrison & Gallup, 2007) | Breath, teeth, pace | Evolutionary Psychology |
+| Mutual gaze raised affection between strangers (Kellerman, Lewis & Laird, 1989) | Eye contact builds tension | Journal of Research in Personality |
+| Dopamine neurons respond to anticipated reward (Fiorillo, Tobler & Schultz, 2003) | Anticipation before a kiss | Science |
+| People accept generic personality descriptions as accurate (Forer, 1949) | Cold reads work; use honestly | Journal of Abnormal and Social Psychology |
+| Perceived upper-body strength explains most variance in men's bodily attractiveness (Sell et al., 2017) | Train upper body | Proceedings of the Royal Society B |
+| Partners "poached" from relationships are less committed (Foster et al., 2014) | Red flag | Journal of Personality and Social Psychology |
+| Contempt and stonewalling predict divorce (Gottman) | Red flags; turn toward bids | Gottman Institute research |
+| Desire needs novelty and some distance (Perel, 2006) | Keep autonomy and novelty in couples | *Mating in Captivity* (practitioner) |
+| Active recall roughly doubles retention vs re-reading (Roediger & Karpicke, 2006) | Learn courses by self-testing | Psychological Science |
+| Rejection sensitivity linked to problematic dating-app use (2025) | Cap app time | Global Dating Insights report |
 
 **Limits.** Most studies use North American or European students and lab-rated photos, not real apps in the user's city. Platform numbers are correlations from companies with products to sell; Hinge's photo figures date from 2017. Some widely shared figures have no traceable source (height percentages, "+50 % if you reply within 24 h", "58 % for personalised messages") and must be labelled as such. The user's own weekly data outranks everything here.
 
@@ -595,13 +852,22 @@ With a reset, everything after the shoot shifts by at least 3 months; use the wa
 - Gitnux — height dating statistics (aggregator, unverified): https://gitnux.org/height-dating-statistics/
 - MSM Coretech — how dating app algorithms work (secondary; its Elo claim contradicts Tinder): https://msmcoretech.com/blogs/how-do-dating-app-algorithms-work
 - SwipeStats — opener flowchart (Miro board linked from the pick-up lines article; practitioner examples, rewritten)
+- SwipeStats — How the Hinge algorithm works (what Hinge discloses): https://www.swipestats.io/blog/hinge-algorithm
+- SwipeStats — Every Hinge prompt in 2026: https://www.swipestats.io/blog/hinge-prompt-list
+- Hinge — 2025 product evolution: https://hinge.co/newsroom/hinge-2025-product-evolution
+- Hinge — Video prompts and prompt polls: https://hinge.co/press/video-prompts-prompt-polls/
+- TechCrunch — Bumble drops its women-first rule (11 August 2026): https://techcrunch.com/2026/08/11/bumble-ditches-its-rule-that-kept-men-from-making-the-first-move/
+- Global Dating Insights — rejection sensitivity and dating-app habits: https://www.globaldatinginsights.com/featured/study-rejection-sensitivity-may-fuel-unhealthy-dating-app-habits/
+- Gottman Institute — bids for connection: https://www.gottman.com/?p=446078523
+- Get Safe Online — safe dating: https://www.getsafeonline.org/safedating/
+- Books cited by the courses (practitioner): Vanessa Van Edwards, *Captivate* and *Cues*; Neil Strauss, *The Game* and *Rules of the Game*; Erik von Markovik, *The Mystery Method*; Mark Manson, *Models*; Charles Duhigg, *Supercommunicators*; David Brooks, *How to Know a Person*; Matthew Dicks, *Storyworthy*; Will Storr, *The Science of Storytelling*; Jack Morin, *The Erotic Mind*; Esther Perel, *Mating in Captivity*; William Cane, *The Art of Kissing*; James Clear, *Atomic Habits*; Ray Oldenburg, *The Great Good Place*; Allan & Barbara Pease, *The Definitive Book of Body Language*
 - Erica Dhawan — *Digital Body Language* (book, practitioner)
-- Practitioner frameworks (profile as landing page, photo scorecard, four-part bio, short texting sequence) adapted and rewritten from dating-coach material by Dating By Blaine and Eduard Andrei (Zoomology); not affiliated or endorsed.
+- Practitioner frameworks (profile as landing page, photo scorecard, four-part bio, short texting sequence) adapted and rewritten from dating-coach material by Dating By Blaine (Online Dating OS, Texting OS, Approach Academy) and Eduard Andrei (Zoomology); not affiliated or endorsed.
 
 ## Guardrails
 
 - Honest self-presentation only: true photos, true facts, no fake profiles, no AI faces.
-- Respect and consent in every message; no pressure, no negging, no pickup-artist manipulation; accept a no gracefully.
+- Respect and consent in every message and every touch; no pressure, no negging to lower someone's self-esteem, no pickup-artist manipulation; a no ends the attempt, accept it gracefully. Course techniques that conflict with this are documented in section 13, not applied.
 - Adults only. Never help target minors or anyone who hasn't opted in (no scraping, no stalking across platforms).
 - Safety: public first dates, tell a friend, verified profiles.
 - Wellbeing first: cap app time; if the user seems distressed by rejection, address that before optimising numbers.

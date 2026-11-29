@@ -1,41 +1,57 @@
-# online-dating-protocol
+# evidence-based-dating
 
-An Agent Skill that turns Claude into an evidence-based online dating coach: it audits a dating-app profile, plans the photos, writes the bio and prompts, sets up the app, scripts the messaging from match to second date, rebuilds Instagram, and runs a weekly KPI review.
+A Claude plugin with 17 dating skills: dating-app profile and strategy, texting, meeting people in person, first dates, consent, relationships, social life, mindset and self-improvement.
 
-Every recommendation is labelled by evidence tier (research, platform data, aggregated user data, practitioner advice, unverified), with sources.
+Every claim in the skills is labelled by evidence tier (research, platform data, aggregated user data, practitioner advice, unverified) and sourced. Claims that didn't hold up when checked were left out. The skills push for respect, honesty and consent, and they don't include pickup-artist tactics.
 
-## What's inside
+## The skills
 
-`SKILL.md` is self-contained:
+| Skill | What it does |
+| --- | --- |
+| `dating-core` | Entry point: sets up your private profile, routes to the right skill, shared rules |
+| `online-dating-protocol` | The full foundation: how apps rank you, photos, bio, messaging, Instagram, in person, KPIs |
+| `profile-audit` | Score photos, order them, rewrite prompts and fields |
+| `app-strategy` | Which apps, daily volume, paid features, timing, small pools, resets |
+| `dating-texting` | Openers, replies, invites, messages between dates, recovery |
+| `approach-coach` | Meeting people in person: places, openers, gyms, rejection, daily habit |
+| `conversation-charisma` | What to say face to face: questions, stories, humour, flirting |
+| `first-date-planner` | Plan the date, confirm, debrief, next-morning message, second date |
+| `escalation-consent` | Reading interest, touch, the first kiss, always with consent |
+| `date-recall-drill` | A 5-question active-recall drill before a date |
+| `dating-kpi-tracker` | Log the funnel, benchmarks, honest statistics for experiments |
+| `glow-up` | Grooming, fitness, eating for your goal, style, presence, a 12-week plan |
+| `social-circle` | Friends and community: anchors, hosting, reconnecting, moving |
+| `mindset-resilience` | Rejection, ghosting, app fatigue, anxiety, overthinking, clinginess, limerence |
+| `relocation-dating` | Dating before, during and after a move, travel modes, long distance |
+| `relationship` | Going exclusive, daily foundations, conflict, sex and desire, breakups |
+| `course-ingestion` | Turn new course material into verified skill updates |
 
-1. How the apps rank you (Tinder's official factors, why Elo is outdated, 2026 features)
-2. Reset protocol (when to delete and how long to wait)
-3. Photos: research findings, a 5-criterion scorecard, six photo slots, hard rules, photographer brief
-4. Bio, prompts and structured fields (what to fill, what to leave empty, and why)
-5. App settings, daily discipline, what to pay for
-6. Messaging: benchmarks, the short match-to-date sequence, icebreakers, reading interest, first and second dates, what to do when things go wrong
-7. Instagram
-8. Small markets, reputation and professional boundaries
-9. Timeline, KPI dashboard and weekly review
-10. Evidence base (25+ studies and datasets) with limits
+## Your private profile
+
+The skills hold no personal data. Everything about you lives in one private file, `dating-profile.md`, that the skills read first. Start from `skills/dating-core/templates/dating-profile.template.md`. Never commit it: `.gitignore` excludes it, along with your KPI log and your drill log.
 
 ## Install
 
-**Claude Code:** copy the folder to `~/.claude/skills/online-dating-protocol/` (personal) or `.claude/skills/online-dating-protocol/` in a project.
+**Claude Code (plugin):**
 
-**Claude apps:** zip the `online-dating-protocol` folder and upload it as a custom skill in your settings (skills must be enabled for your account).
+```
+/plugin marketplace add lucasbaret/evidence-based-dating
+/plugin install evidence-based-dating@evidence-based-dating
+```
 
-Then ask things like "audit my Tinder profile", "write my Hinge prompts", "what do I reply to this match?" or "build me a 12-week dating plan".
+**Single skills:** copy any folder from `skills/` into `~/.claude/skills/` (Claude Code), or zip a skill folder and upload it as a custom skill in the Claude apps (skills must be enabled for your account).
+
+Then ask things like "audit my Hinge profile", "what do I reply to this match?", "plan my date on Saturday", "I got ghosted again" or "I'm moving to another city in March".
 
 ## Scope and caveats
 
-- Built and tested for men seeking women on Tinder and Instagram, where most of the published data comes from. It adapts to other apps and audiences, but numbers from one population don't always transfer.
-- Most studies use students and lab-rated photos; platform figures are correlations published by companies. Your own weekly data beats everything in here.
-- Not legal, medical or therapeutic advice.
+- Much of the published data comes from men seeking women on Tinder and Hinge, US and Europe. The skills adapt to other people and places, but numbers don't always transfer.
+- Most studies are correlational or use students and lab settings, and platform figures come from companies with products to sell. Your own weekly data beats everything here.
+- This isn't legal, medical or therapeutic advice. The skills point to professionals when that's what's needed.
 
 ## Credits
 
-Research and data sources are listed at the end of `SKILL.md`. Some practitioner frameworks (profile as landing page, photo scorecard, four-part bio, short texting sequence) are adapted and rewritten from dating-coach material by Dating By Blaine and Eduard Andrei (Zoomology). This project is not affiliated with or endorsed by Dating By Blaine, Eduard Andrei, Zoomology, Tinder, Hinge, Bumble, Match Group or any other company mentioned.
+The research and data sources are listed in each skill. Some practitioner frameworks are adapted and rewritten (no copied text, scripts or slides) from material by Dating By Blaine (Online Dating OS, Texting OS, Approach Academy) and Eduard Andrei (Zoomology). This project isn't affiliated with or endorsed by them, or by Tinder, Hinge, Bumble, Match Group or any other company mentioned.
 
 ## License
 
